@@ -55,7 +55,7 @@ POINTCLOUD_CONFIG = {
 # Camera configuration based on character
 CAMERA_CONFIG = {
     "doozy-hiphop": {
-        "distance": 1.5,
+        "distance": 4.5,
         "height_offset": 3,
     },
     "mouse-hiphop": {
@@ -67,7 +67,7 @@ CAMERA_CONFIG = {
         "height_offset": 1.5,
     },
     "vegas-hiphop": {
-        "distance": 1.5,
+        "distance": 3,
         "height_offset": 2,
     },
 }
