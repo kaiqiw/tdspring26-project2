@@ -1,7 +1,7 @@
- #file
+#file
 
- #folder
- batch_output/
- output_01/
- pointcloud_character_assets/
+#folder
+batch_output/
+output_01/
+pointcloud_character_assets/
 __pycache__/
